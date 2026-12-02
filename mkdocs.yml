@@ -42,6 +42,7 @@ nav:
               - T0: examples/t0-family.ipynb
               - Kumo: examples/kumo-family.ipynb
               - Timestral: examples/timestral-family.ipynb
+              - Simons: examples/simons-family.ipynb
               - TimeH2O: examples/timeh2o-family.ipynb
               - TiRex: examples/tirex-family.ipynb
               - TabPFN: examples/tabpfn-family.ipynb
@@ -70,6 +71,7 @@ nav:
       - experiments/fev.md
   - Changelogs:
       - changelogs/index.md
+      - changelogs/v0.0.43.md
       - changelogs/v0.0.42.md
       - changelogs/v0.0.41.md
       - changelogs/v0.0.40.md
