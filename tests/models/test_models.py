@@ -33,6 +33,10 @@ def test_kumo_import():
     from timecopilot.models.foundation.kumo import Kumo  # noqa: F401
 
 
+def test_simons_import():
+    from timecopilot.models.foundation.simons import Simons  # noqa: F401
+
+
 def test_tabby_import():
     from timecopilot.models.foundation.tabby import Tabby  # noqa: F401
 
