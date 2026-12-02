@@ -68,7 +68,7 @@ dependencies = [
   "catboost>=1.2.10",
   "datasets>=4.1.1",
   "fire",
-  "foundationforecast>=0.1.21",
+  "foundationforecast>=0.1.24",
   "fsspec>=2025.9.0",
   "huggingface-hub>=0.36.2,<2.0",
   "hydra-core>=1.3.2",
@@ -113,7 +113,7 @@ version = "0.0.42"
 
 [project.optional-dependencies]
 ci-proto = [
-  "foundationforecast[ci-proto]>=0.1.21",
+  "foundationforecast[ci-proto]>=0.1.24",
 ]
 distributed = [
   "dask<=2024.12.1",

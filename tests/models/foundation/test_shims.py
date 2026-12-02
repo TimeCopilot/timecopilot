@@ -6,6 +6,7 @@ from timecopilot.models.foundation.chronos import Chronos
 from timecopilot.models.foundation.ciproto import CIProto
 from timecopilot.models.foundation.kumo import Kumo
 from timecopilot.models.foundation.moirai import Moirai
+from timecopilot.models.foundation.simons import Simons
 from timecopilot.models.foundation.tabby import Tabby
 from timecopilot.models.foundation.tafsut import Tafsut
 from timecopilot.models.foundation.timegpt import TimeGPT
@@ -19,6 +20,7 @@ SHIM_MODELS = [
     CIProto,
     Kumo,
     Moirai,
+    Simons,
     Tabby,
     Tafsut,
     TimesFM,

@@ -26,6 +26,11 @@
         members:
             - PatchTSTFM
 
+::: timecopilot.models.foundation.simons
+    options:
+        members:
+            - Simons
+
 ::: timecopilot.models.foundation.sundial
     options:
         members:
