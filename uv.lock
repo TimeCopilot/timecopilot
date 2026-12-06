@@ -1671,7 +1671,7 @@ wheels = [
 
 [[package]]
 name = "foundationforecast"
-version = "0.1.24"
+version = "0.1.25"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "gluonts", extra = ["torch"] },
@@ -1683,12 +1683,12 @@ dependencies = [
     { name = "scipy", version = "1.15.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "simons-forecasting" },
     { name = "tabpfn-time-series", marker = "python_full_version < '3.13'" },
     { name = "tafsut" },
     { name = "tfc-t0", extra = ["torch"], marker = "python_full_version >= '3.11' and python_full_version < '3.14'" },
     { name = "timecopilot-chronos-forecasting" },
     { name = "timecopilot-kumo-forecast" },
-    { name = "timecopilot-simons" },
     { name = "timecopilot-timesfm" },
     { name = "timecopilot-timestral" },
     { name = "timecopilot-tirex", marker = "python_full_version >= '3.11'" },
@@ -1700,9 +1700,9 @@ dependencies = [
     { name = "transformers" },
     { name = "utilsforecast" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3b/cd/7975839b1813b8ea28bc2af41c8ac4f7109ec314aaf441a1951cbb784174/foundationforecast-0.1.24.tar.gz", hash = "sha256:bf368bdd1d7b4512ef63b64a478267f2b52a4599dcf6b196f10e9a35842a2cbb", size = 13665904, upload-time = "2026-11-25T21:24:31.702Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/82/57/b9b8bfa7b1012f6ee64b08b8e722bdf10469de91437327b8cf218592280d/foundationforecast-0.1.25.tar.gz", hash = "sha256:289f073b4f5aca525fecd687cb75fa49f380a40bebc2d8db2bc197c41b58eddb", size = 13666382, upload-time = "2026-12-06T20:52:25.757Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/22/2b/c481016cc82bfe782b6d65ccee0fdee7fb2bc55e2a17872eaf4f9af29a3e/foundationforecast-0.1.24-py3-none-any.whl", hash = "sha256:cfb0b2596c1d936518f491232f2b6be6b1b97f5fc783334308e1b58b4f820aa2", size = 134286, upload-time = "2026-11-25T21:24:30.228Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/40/99be327ed121070886c0ceca3a2e5fc16188da677632dce4c4a89531ff07/foundationforecast-0.1.25-py3-none-any.whl", hash = "sha256:975f8fe669c0dbff9dd6aca232aff74e10b34a0b76f58b129278e23ae0330382", size = 134229, upload-time = "2026-12-06T20:52:24.456Z" },
 ]
 
 [package.optional-dependencies]
@@ -7015,6 +7015,23 @@ wheels = [
 ]
 
 [[package]]
+name = "simons-forecasting"
+version = "0.1.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "huggingface-hub" },
+    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
+    { name = "numpy", version = "2.1.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version != '3.11.*'" },
+    { name = "safetensors", version = "0.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "safetensors", version = "0.8.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "torch" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ee/62/6d804dbb3a65c565ec07c97c99c298c4eae6b1dc6cdd8f52475e0f0fbd44/simons_forecasting-0.1.4.tar.gz", hash = "sha256:5fdd0e4d8f79d0e45d221e7543324fc259e5596444fe7ec70c960c32821c8558", size = 1415617, upload-time = "2026-12-04T09:49:25.626Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3b/50/df33099ddcbfceb2501ae64b1830081d84743b5f4d8365b4a4c94761d065/simons_forecasting-0.1.4-py3-none-any.whl", hash = "sha256:aee0a0e47e8bc2d391826ad2f716e391b58943ae4f26e4e5a6a339d2281d41e1", size = 160956, upload-time = "2026-12-04T09:49:24.388Z" },
+]
+
+[[package]]
 name = "six"
 version = "1.17.0"
 source = { registry = "https://pypi.org/simple" }
@@ -7705,8 +7722,8 @@ requires-dist = [
     { name = "dask", marker = "extra == 'distributed'", specifier = "<=2024.12.1" },
     { name = "datasets", specifier = ">=4.1.1" },
     { name = "fire" },
-    { name = "foundationforecast", specifier = ">=0.1.24" },
-    { name = "foundationforecast", extras = ["ci-proto"], marker = "extra == 'ci-proto'", specifier = ">=0.1.24" },
+    { name = "foundationforecast", specifier = ">=0.1.25" },
+    { name = "foundationforecast", extras = ["ci-proto"], marker = "extra == 'ci-proto'", specifier = ">=0.1.25" },
     { name = "fsspec", specifier = ">=2025.9.0" },
     { name = "fugue", extras = ["dask", "ray", "spark"], marker = "extra == 'distributed'", specifier = ">=0.9.0" },
     { name = "huggingface-hub", specifier = ">=0.36.2,<2.0" },
@@ -7842,23 +7859,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/2a/22/8cd247d191e4061a051acfc8f5c8524e283f493ffd1db4b44bb0f7f552e9/timecopilot_kumo_forecast-0.1.0.tar.gz", hash = "sha256:c66ebe7d9be0fe9ee4f8dcfbb0b8a2ba0df6be844b6b3c7add7ac128575efb7c", size = 137607, upload-time = "2026-11-09T19:36:39.367Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d1/ed/4345fde5b055df13e0b5a0a2beed831dbd5f05fdebab4abfdd3a5c2ce88b/timecopilot_kumo_forecast-0.1.0-py3-none-any.whl", hash = "sha256:6f8f7482723481773a52be215b6daf597edbdafd6fff253495f526267089684e", size = 17526, upload-time = "2026-11-09T19:36:38.107Z" },
-]
-
-[[package]]
-name = "timecopilot-simons"
-version = "0.1.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "huggingface-hub" },
-    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
-    { name = "numpy", version = "2.1.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version != '3.11.*'" },
-    { name = "safetensors", version = "0.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "safetensors", version = "0.8.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
-    { name = "torch" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/2d/d7/b400b6e3e641a8acbf7f5d355d0198d7f2b3d4a30c2a131bbd6a20456055/timecopilot_simons-0.1.0.tar.gz", hash = "sha256:9cf5c9da35fc1c44728e3cc88a50339736465352b025400fe6c39096227007ea", size = 39814, upload-time = "2026-11-23T21:44:30.917Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/e7/f4/a7c485e90743b6b356efff4a811d81382e0fc39adbae4ef440c90763b7fe/timecopilot_simons-0.1.0-py3-none-any.whl", hash = "sha256:2db4f1e6ac2670b7fd863919805e2e605101d1eb41ba08d54decf19a9542e8f3", size = 37867, upload-time = "2026-11-23T21:44:29.816Z" },
 ]
 
 [[package]]
