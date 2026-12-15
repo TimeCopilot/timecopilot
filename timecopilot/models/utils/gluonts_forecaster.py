@@ -5,6 +5,7 @@ from typing import Any
 import pandas as pd
 import torch
 import utilsforecast.processing as ufp
+from foundationforecast.core.quantiles import quantile_column_name
 from gluonts.dataset.pandas import PandasDataset
 from gluonts.model.forecast import Forecast
 from gluonts.torch.model.predictor import PyTorchPredictor
@@ -87,7 +88,7 @@ class GluonTSForecaster(Forecaster):
             for q in quantiles:
                 fcst_df = ufp.assign_columns(
                     fcst_df,
-                    f"{model_name}-q-{int(q * 100)}",
+                    quantile_column_name(model_name, q),
                     fcst.quantile(q),
                 )
         return fcst_df

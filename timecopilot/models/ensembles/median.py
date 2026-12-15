@@ -1,4 +1,5 @@
 import pandas as pd
+from foundationforecast.core.quantiles import quantile_column_name
 from sklearn.isotonic import IsotonicRegression
 
 from ... import TimeCopilotForecaster
@@ -133,9 +134,8 @@ class MedianEnsemble(Forecaster):
             qs = sorted(qc.quantiles)
             q_cols = []
             for q in qs:
-                pct = int(q * 100)
-                models_q_cols = [f"{col}-q-{pct}" for col in model_cols]
-                q_col = f"{self.alias}-q-{pct}"
+                models_q_cols = [quantile_column_name(col, q) for col in model_cols]
+                q_col = quantile_column_name(self.alias, q)
                 fcst_df[q_col] = _fcst_df[models_q_cols].median(axis=1)
                 q_cols.append(q_col)
             # enforce monotonicity
