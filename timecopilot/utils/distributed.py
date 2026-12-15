@@ -7,6 +7,7 @@ from multiprocessing import current_process
 from typing import TYPE_CHECKING, Any
 
 import pandas as pd
+from foundationforecast.core.quantiles import quantile_column_name
 
 from timecopilot.forecaster import AnyDataFrame
 
@@ -103,7 +104,7 @@ def _get_schema(
         quantiles = sorted(quantiles)
         for model in models:
             for q in quantiles:
-                schema.append(f"{model.alias}-q-{int(q * 100)}:double")
+                schema.append(f"{quantile_column_name(model.alias, q)}:double")
 
     return schema
 
